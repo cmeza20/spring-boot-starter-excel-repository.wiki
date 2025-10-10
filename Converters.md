@@ -2,7 +2,7 @@
 
 Manual use of the converter that uses internal repositories
 
-##### ToExcelConverter Class #####
+##### Converter Class #####
 
 | METHOD                      | CLASS                  | DESCRIPTION                                                                                                   |
 |-----------------------------|------------------------|---------------------------------------------------------------------------------------------------------------|
