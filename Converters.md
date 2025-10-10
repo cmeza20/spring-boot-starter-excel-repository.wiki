@@ -60,6 +60,7 @@ void testModel() throws FileNotFoundException {
     List<Customer> results = converter.build(file);
 
     Assertions.assertNotNull(results, "Customers not found");
+}
 ```
 
 ### toModel(Class<?>, Class<?>) :: Example
@@ -94,5 +95,6 @@ void testModelMap() throws FileNotFoundException {
     List<SimpleCustomer> simpleCustomers = converter.buildMap(file);
 
     Assertions.assertNotNull(simpleCustomers, "Customers not found");
+
 }
 ```
