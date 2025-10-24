@@ -11,11 +11,13 @@ spring:
       only-parameter-declared-annotations: false
       dsl:
         to-model:
-          [METHOD NAME]:
-            [Annotations ATTRS]
+          [CLASS NAME]
+            [METHOD NAME]:
+              [Annotations ATTRS]
         to-excel:
-          [METHOD NAME]:
-            [Annotations ATTRS]        
+          [CLASS NAME]
+            [METHOD NAME]:
+              [Annotations ATTRS]        
 ```
 
 
@@ -28,5 +30,5 @@ spring:
 | spring.excel.repository.only-method-declared-annotations     | Boolean  | FALSE              | Search only for annotations declared in the method                         |
 | spring.excel.repository.only-declared-methods     | Boolean  | FALSE              | Search only declared methods                         |
 | spring.excel.repository.only-parameter-declared-annotations     | Boolean  | FALSE              | Search only annotations declared in the parameter                         |
-| spring.excel.repository.dsl.to-model     | Object[]  | | DSL @ToModel annotation by method name                         |
-| spring.excel.repository.dsl.to-excel     | Object[]  | | DSL @ToExcel annotation by method name                         |
+| spring.excel.repository.dsl.to-model     | Map<String, ToModel>  | | DSL @ToModel annotation by method name                         |
+| spring.excel.repository.dsl.to-excel     | Map<String, ToModel>  | | DSL @ToExcel annotation by method name                         |
