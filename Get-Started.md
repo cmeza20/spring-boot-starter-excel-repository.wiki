@@ -8,7 +8,7 @@
 <dependency>
     <groupId>com.cmeza</groupId>
     <artifactId>spring-boot-starter-excel-repository</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
 </dependency>
 ```
 
