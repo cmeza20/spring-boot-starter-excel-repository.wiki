@@ -6,14 +6,20 @@ Interface that provides a service to resolve keys from the properties
 public interface ExcelPropertyResolver {
     String resolvePlaceholders(String key);
 
+    String resolvePlaceholders(String key, String message);
+
     String resolveRequiredPlaceholders(String key);
+
+     String resolveRequiredPlaceholders(String key, String message);
 }
 ```
 
 | METHOD                        | CLASS  | DESCRIPTION                                                                       |
 |-------------------------------|--------|-----------------------------------------------------------------------------------|
-| resolvePlaceholders()         | String | Returns the value of the key                                                      |
-| resolveRequiredPlaceholders() | String | Returns the value of the key, but it must exist, otherwise it throws an Exception |
+| resolvePlaceholders(String)         | String | Returns the value of the key                                                      |
+| resolvePlaceholders(String, String)         | String | Returns the value of the key with custom message |
+| resolveRequiredPlaceholders(String) | String | Returns the value of the key, but it must exist, otherwise it throws an Exception |
+| resolveRequiredPlaceholders(String, String) | String | Returns the value of the key, but it must exist, otherwise it throws an Exception with custom message |
 
 ### Example
 
