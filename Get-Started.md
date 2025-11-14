@@ -1,6 +1,7 @@
 ## Dependencies ##
 
-* **Java >= 8**
+* Java 17 or higher
+* Spring boot 3.0.0 or higher
 
 ## Maven Integration ##
 
@@ -8,7 +9,7 @@
 <dependency>
     <groupId>com.cmeza</groupId>
     <artifactId>spring-boot-starter-excel-repository</artifactId>
-    <version>1.0.2</version>
+    <version>3.0.0</version>
 </dependency>
 ```
 
