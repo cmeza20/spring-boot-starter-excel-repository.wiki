@@ -3,6 +3,7 @@ spring:
   excel:
     repository:
       loggable: false
+      excel-folder: 'classpath:/excel/**'
       global-sheet-configuration-bean: ''
       global-excel-configuration-bean: ''
       global-style-configuration-bean: ''
@@ -24,6 +25,7 @@ spring:
 | ATTRIBUTE                                                  | TYPE    | DEFAULT VALUE      | DESCRIPTION                                                                           |
 |------------------------------------------------------------|---------|--------------------|---------------------------------------------------------------------------------------|
 | spring.excel.repository.loggeable                           | Boolean | FALSE              | Print information about the method and its result to the console, globally |
+| spring.excel.repository.excel-folder | String | classpath:/excel/** | Directory path from which properties are automatically imported |
 | spring.excel.repository.global-sheet-configuration-bean     | String  | | Global sheet configuration                         |
 | spring.excel.repository.global-excel-configuration-bean     | String  | | Global excel configuration                         |
 | spring.excel.repository.global-style-configuration-bean     | String[]  | | Global style configuration                         |
